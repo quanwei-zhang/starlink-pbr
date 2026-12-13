@@ -1,0 +1,17 @@
+{
+  "name": "starlink-pbr",
+  "version": "0.1.0",
+  "description": "Predictive Buffer Reserve for live video streaming",
+  "type": "module",
+  "exports": {
+    ".": "./src/pbr.js",
+    "./dashjs": "./src/dashjs.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "node examples/replay.js",
+    "test": "node --test"
+  }
+}
